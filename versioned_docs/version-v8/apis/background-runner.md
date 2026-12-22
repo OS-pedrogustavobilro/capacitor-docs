@@ -13,7 +13,7 @@ Background Runner provides an event-based standalone JavaScript environment for 
 ## Install
 
 ```bash
-npm install @capacitor/background-runner@latest-8
+npm install @capacitor/background-runner
 npx cap sync
 ```
 
